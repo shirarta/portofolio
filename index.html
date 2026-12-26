@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio — Shira Artanti Sudarsono</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'] },
+                    colors: {
+                        cream: '#fdfaf6',
+                        creamDark: '#f3ece1',
+                        navy: '#1e293b',
+                        navyDeep: '#0f172a',
+                        navySoft: '#334155',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body class="bg-cream text-navy dark:bg-navyDeep dark:text-cream antialiased transition-colors duration-300">
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-cream/90 dark:bg-navyDeep/90 backdrop-blur-md border-b border-navy/10 dark:border-cream/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#home" class="font-bold text-lg tracking-tight">Portofolio<span class="opacity-50">.</span></a>
+            <nav class="hidden md:flex items-center gap-1 text-sm font-medium">
+                <a href="#home" class="px-3.5 py-1.5 rounded-full hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy transition">Home</a>
+                <a href="#about" class="px-3.5 py-1.5 rounded-full hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy transition">About</a>
+                <a href="#portfolio" class="px-3.5 py-1.5 rounded-full hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy transition">Portfolio</a>
+                <a href="#certifications" class="px-3.5 py-1.5 rounded-full hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy transition">Certifications</a>
+                <a href="#contact" class="px-3.5 py-1.5 rounded-full hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy transition">Contact</a>
+            </nav>
+            <div class="flex items-center gap-2">
+                <button id="themeToggle" aria-label="Dark Mode" class="w-9 h-9 rounded-full border border-navy/20 dark:border-cream/20 flex items-center justify-center hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy transition">
+                    <i class="bi bi-moon-stars text-sm dark:hidden"></i>
+                    <i class="bi bi-sun text-sm hidden dark:inline"></i>
+                </button>
+                <button id="mobileMenuBtn" aria-label="Menu" class="md:hidden w-9 h-9 rounded-full border border-navy/20 dark:border-cream/20 flex items-center justify-center">
+                    <i class="bi bi-list text-lg"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden border-t border-navy/10 dark:border-cream/10 bg-cream dark:bg-navyDeep px-4 py-3 space-y-1 text-sm font-medium">
+            <a href="#home" class="block px-3 py-2 rounded-xl hover:bg-navy/5 dark:hover:bg-cream/10">Home</a>
+            <a href="#about" class="block px-3 py-2 rounded-xl hover:bg-navy/5 dark:hover:bg-cream/10">About</a>
+            <a href="#portfolio" class="block px-3 py-2 rounded-xl hover:bg-navy/5 dark:hover:bg-cream/10">Portfolio</a>
+            <a href="#certifications" class="block px-3 py-2 rounded-xl hover:bg-navy/5 dark:hover:bg-cream/10">Certifications</a>
+            <a href="#contact" class="block px-3 py-2 rounded-xl hover:bg-navy/5 dark:hover:bg-cream/10">Contact</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="pt-32 pb-20 md:pt-40 md:pb-24 max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-12 items-center">
+        <div class="md:col-span-7 order-2 md:order-1">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-navy/5 dark:bg-cream/10 border border-navy/15 dark:border-cream/15 text-xs font-semibold mb-5">Hallow, perkenalkan saya</span>
+            <h1 class="text-4xl sm:text-5xl font-bold tracking-tight leading-tight mb-3">Shira Artanti Sudarsono</h1>
+            <p class="text-lg font-medium text-navySoft dark:text-cream/80 mb-5">Mahasiswa D3 Teknik Informatika — UNS</p>
+            <p class="text-sm sm:text-base text-navySoft/80 dark:text-cream/70 leading-relaxed max-w-xl mb-8">
+                Berfokus dalam membangun aplikasi web, mobile, dan desain UI/UX yang rapi, fungsional, serta menyenangkan untuk digunakan.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+                <a href="#portfolio" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-navy hover:bg-navySoft text-cream dark:bg-cream dark:text-navy font-semibold text-sm transition">Lihat Portofolio <i class="bi bi-arrow-down-right"></i></a>
+                <a href="CV_Shira.pdf" download class="inline-flex items-center gap-2 px-6 py-3 rounded-full border-2 border-navy dark:border-cream hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy font-semibold text-sm transition"><i class="bi bi-download"></i> Download CV</a>
+            </div>
+            <!-- Social Links di Home -->
+            <div class="flex flex-wrap items-center gap-5 mt-6 text-sm font-medium text-navy/75 dark:text-cream/80">
+                <a href="https://github.com/shirarta" target="_blank" rel="noopener noreferrer" class="hover:text-navy dark:hover:text-cream inline-flex items-center gap-1.5 transition">
+                    <i class="bi bi-github text-base"></i> github.com/shirarta
+                </a>
+                <a href="https://www.linkedin.com/in/shira-artanti" target="_blank" rel="noopener noreferrer" class="hover:text-navy dark:hover:text-cream inline-flex items-center gap-1.5 transition">
+                    <i class="bi bi-linkedin text-base"></i> LinkedIn
+                </a>
+                <a href="https://www.instagram.com/shirarta_" target="_blank" rel="noopener noreferrer" class="hover:text-navy dark:hover:text-cream inline-flex items-center gap-1.5 transition">
+                    <i class="bi bi-instagram text-base"></i> @shirarta_
+                </a>
+            </div>
+        </div>
+        <div class="md:col-span-5 order-1 md:order-2 flex justify-center">
+            <div class="relative w-72 h-72 sm:w-80 sm:h-80">
+                <div class="absolute inset-0 bg-navy dark:bg-cream/20 rounded-[2.5rem] rotate-6"></div>
+                <img src="rara.jpg" alt="Shira" class="relative w-full h-full object-cover object-top rounded-[2.5rem] border-4 border-cream dark:border-navyDeep shadow-xl">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT & SKILLS -->
+    <section id="about" class="py-20 bg-creamDark/60 dark:bg-navy/50 border-y border-navy/10 dark:border-cream/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-10 items-center">
+            <div class="md:col-span-5 flex justify-center">
+                <div class="p-3 bg-cream dark:bg-navy rounded-3xl shadow-md border border-navy/10 dark:border-cream/10 max-w-xs w-full text-center">
+                    <img src="rara.jpg" alt="Shira Artanti" class="w-full h-80 object-cover object-top rounded-2xl mb-3">
+                    <p class="font-semibold text-sm">Shira Artanti Sudarsono</p>
+                    <p class="text-xs text-navySoft/80 dark:text-cream/70 pb-1">Klaten, Jawa Tengah</p>
+                </div>
+            </div>
+            <div class="md:col-span-7">
+                <span class="text-xs font-bold uppercase tracking-widest opacity-60">Tentang Saya</span>
+                <h2 class="text-3xl font-bold mt-1 mb-4">About Me</h2>
+                <p class="text-sm sm:text-base text-navySoft dark:text-cream/80 leading-relaxed text-justify mb-6">
+                    Mahasiswa D3 Teknik Informatika di Universitas Sebelas Maret dengan minat yang kuat di bidang teknologi informasi, khususnya pengembangan aplikasi web dan mobile. Saya berfokus mempelajari teknologi baru dan berkolaborasi dalam proyek inovatif.
+                </p>
+                <div class="flex flex-wrap gap-2 text-xs font-medium">
+                    <span class="px-3.5 py-1.5 rounded-full bg-navy text-cream dark:bg-cream dark:text-navy">JavaScript</span>
+                    <span class="px-3.5 py-1.5 rounded-full border border-navy/25 dark:border-cream/25 bg-cream dark:bg-navy">HTML &amp; CSS</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-navy text-cream dark:bg-cream dark:text-navy">Bootstrap</span>
+                    <span class="px-3.5 py-1.5 rounded-full border border-navy/25 dark:border-cream/25 bg-cream dark:bg-navy">Python</span>
+                    <span class="px-3.5 py-1.5 rounded-full border border-navy/25 dark:border-cream/25 bg-cream dark:bg-navy">MySQL</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-navy text-cream dark:bg-cream dark:text-navy">GitHub</span>
+                    <span class="px-3.5 py-1.5 rounded-full border border-navy/25 dark:border-cream/25 bg-cream dark:bg-navy">UI/UX (Figma)</span>
+                    <span class="px-3.5 py-1.5 rounded-full border border-navy/25 dark:border-cream/25 bg-cream dark:bg-navy">PowerShell &amp; Bash</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-12">
+            <span class="text-xs font-bold uppercase tracking-widest opacity-60">Karya Saya</span>
+            <h2 class="text-3xl font-bold mt-1">Portfolio</h2>
+        </div>
+        <div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto"></div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="py-20 bg-creamDark/60 dark:bg-navy/50 border-y border-navy/10 dark:border-cream/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest opacity-60">Pembelajaran Berkelanjutan</span>
+                    <h2 class="text-3xl font-bold mt-1">Certifications</h2>
+                </div>
+                <div class="flex flex-wrap gap-2" id="certFilters">
+                    <button onclick="filterCerts('all', this)" class="cert-filter px-4 py-1.5 rounded-full text-xs font-semibold bg-navy text-cream dark:bg-cream dark:text-navy transition">Semua (13)</button>
+                    <button onclick="filterCerts('aws', this)" class="cert-filter px-4 py-1.5 rounded-full text-xs font-semibold border border-navy/20 dark:border-cream/20 hover:bg-navy/10 transition">AWS</button>
+                    <button onclick="filterCerts('oracle', this)" class="cert-filter px-4 py-1.5 rounded-full text-xs font-semibold border border-navy/20 dark:border-cream/20 hover:bg-navy/10 transition">Oracle</button>
+                    <button onclick="filterCerts('cisco', this)" class="cert-filter px-4 py-1.5 rounded-full text-xs font-semibold border border-navy/20 dark:border-cream/20 hover:bg-navy/10 transition">Cisco</button>
+                    <button onclick="filterCerts('other', this)" class="cert-filter px-4 py-1.5 rounded-full text-xs font-semibold border border-navy/20 dark:border-cream/20 hover:bg-navy/10 transition">Lainnya</button>
+                </div>
+            </div>
+            <div id="certGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="py-20 max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="rounded-3xl bg-gradient-to-br from-navyDeep via-navy to-navySoft text-cream p-8 sm:p-14 shadow-xl">
+            <p class="text-xs font-bold uppercase tracking-widest text-cream/70 mb-3">MARI TERHUBUNG</p>
+            <h2 class="text-3xl sm:text-4xl font-bold leading-tight mb-4 max-w-xl">Terbuka untuk Kolaborasi, Proyek &amp; Magang</h2>
+            <p class="text-cream/80 text-sm sm:text-base max-w-xl mb-8">Jangan ragu untuk menghubungi saya melalui email atau jejaring di bawah ini.</p>
+            <div class="flex flex-wrap gap-3 mb-7">
+                <button onclick="copyEmail()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-cream text-navy hover:bg-creamDark text-sm font-semibold transition">
+                    <i class="bi bi-copy"></i> <span id="copyText">Salin Email: shira23artanti@gmail.com</span>
+                </button>
+                <a href="mailto:shira23artanti@gmail.com" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-cream/15 hover:bg-cream/25 border border-cream/30 text-cream text-sm font-semibold transition">
+                    <i class="bi bi-envelope"></i> Kirim Email
+                </a>
+            </div>
+            <div class="flex flex-wrap gap-5 text-sm text-cream/85">
+                <a href="https://github.com/shirarta" target="_blank" rel="noopener noreferrer" class="hover:text-cream inline-flex items-center gap-1.5"><i class="bi bi-github"></i> github.com/shirarta</a>
+                <a href="https://www.linkedin.com/in/shira-artanti" target="_blank" rel="noopener noreferrer" class="hover:text-cream inline-flex items-center gap-1.5"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                <a href="https://www.instagram.com/shirarta_" target="_blank" rel="noopener noreferrer" class="hover:text-cream inline-flex items-center gap-1.5"><i class="bi bi-instagram"></i> @shirarta_</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 border-t border-navy/10 dark:border-cream/10 max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+        <p class="opacity-75">&copy; 2026 Shira Artanti Sudarsono.</p>
+        <a href="CV_Shira.pdf" download class="px-4 py-2 rounded-full bg-navy text-cream dark:bg-cream dark:text-navy text-xs font-semibold"><i class="bi bi-download"></i> Download CV</a>
+    </footer>
+
+    <!-- MODAL PREVIEW SERTIFIKAT -->
+    <div id="modalCert" class="fixed inset-0 z-50 hidden items-center justify-center bg-navyDeep/80 backdrop-blur-sm p-4">
+        <div class="bg-cream dark:bg-navy rounded-3xl max-w-4xl w-full h-[85vh] flex flex-col overflow-hidden shadow-2xl">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-navy/10 dark:border-cream/10">
+                <h4 id="certTitle" class="font-bold text-base truncate pr-4">Preview</h4>
+                <div class="flex items-center gap-2 shrink-0">
+                    <a id="certNewTab" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full border border-navy/20 dark:border-cream/20 text-xs font-semibold hover:bg-navy hover:text-cream transition"><i class="bi bi-box-arrow-up-right"></i> Buka Penuh</a>
+                    <button onclick="closeCertModal()" class="w-8 h-8 rounded-full hover:bg-navy/10 dark:hover:bg-cream/10 flex items-center justify-center"><i class="bi bi-x-lg"></i></button>
+                </div>
+            </div>
+            <iframe id="certFrame" src="" class="flex-1 w-full border-0 bg-slate-200 dark:bg-slate-900"></iframe>
+        </div>
+    </div>
+
+    <!-- MODAL DETAIL PROYEK -->
+    <div id="modalProject" class="fixed inset-0 z-50 hidden items-center justify-center bg-navyDeep/80 backdrop-blur-sm p-4">
+        <div class="bg-cream dark:bg-navy rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border border-navy/10 dark:border-cream/10">
+            <div class="flex items-start justify-between gap-4 mb-4">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-widest opacity-60">Detail Proyek</span>
+                    <h4 id="projTitle" class="font-bold text-xl mt-0.5">Nama Proyek</h4>
+                </div>
+                <button onclick="closeProjectModal()" class="w-8 h-8 rounded-full hover:bg-navy/10 dark:hover:bg-cream/10 flex items-center justify-center shrink-0">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+            </div>
+
+            <p id="projDesc" class="text-sm text-navySoft dark:text-cream/80 leading-relaxed mb-4"></p>
+
+            <!-- Kotak PERAN SAYA -->
+            <div class="bg-creamDark/60 dark:bg-navyDeep/70 border-l-4 border-navy dark:border-cream rounded-r-xl p-4 mb-5">
+                <p class="text-[11px] font-bold uppercase tracking-widest text-navy/80 dark:text-cream/70 mb-1.5">Peran Saya</p>
+                <p id="projRole" class="text-xs sm:text-sm text-navySoft dark:text-cream/85 leading-relaxed"></p>
+            </div>
+
+            <!-- Tags Teknologi -->
+            <div id="projTags" class="flex flex-wrap gap-2 mb-6"></div>
+
+            <!-- Tombol Live Demo & GitHub -->
+            <div class="flex flex-wrap items-center gap-3">
+                <a id="projDemo" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy text-cream dark:bg-cream dark:text-navy text-sm font-semibold hover:opacity-90 transition">
+                    <i class="bi bi-box-arrow-up-right"></i> Live Demo
+                </a>
+                <a id="projGithub" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-navy/25 dark:border-cream/25 text-sm font-semibold hover:bg-navy hover:text-cream dark:hover:bg-cream dark:hover:text-navy transition">
+                    <i class="bi bi-github"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // DATA PROYEK
+        const projects = [
+            {
+                title: "GO-Digital UMKM",
+                icon: "bi-ui-checks",
+                desc: "Platform untuk membantu UMKM dalam promosi produk secara digital.",
+                role: "BPMN &amp; Sequence Diagram (Riwayat Transaksi), Class Diagram (Transaction &amp; Order Processing), UI Design &amp; implementasi <code class='px-1.5 py-0.5 rounded bg-navy/10 dark:bg-cream/10 text-xs font-mono'>HalamanTransaksi.php</code> (kalkulasi dinamis ongkir, biaya layanan, kode voucher, validasi data).",
+                tags: ["PHP", "MySQL", "Tailwind CSS", "JavaScript", "PHPMailer"],
+                demo: "https://link-demo-kamu.com",
+                github: "https://github.com/shirarta"
+            },
+            {
+                title: "INVENIO",
+                icon: "bi-person-vcard",
+                desc: "Sistem Informasi Manajemen Inventaris & Sirkulasi Peralatan Broadcast TV.",
+                role: "Quality Assurance (QA) / Tester",
+                tags: ["Vue 3", "Bootstrap 5", "Laravel 13 (PHP 8.4)", "PostgreSQL 17", "PHPUnit", "Postman", "Jira", "Git/GitHub", "Vercel", "Railway", "Supabase"],
+                demo: "https://invenio-project.vercel.app",
+                github: "https://github.com/zakinurrohimm/invenio-project-akhir.git"
+            }
+        ];
+
+        // DATA 13 SERTIFIKAT (Semua seragam PDF tanpa file badge PNG)
+        const certs = [
+            { cat: "aws", issuer: "AWS Academy", year: "Juni 2026", title: "AWS Academy Graduate – Cloud Foundations", pdf: "sertif/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20260624-30-yhwnch.pdf" },
+            { cat: "oracle", issuer: "Oracle Academy", year: "2026", title: "Award of Completion: Database Design (English)", pdf: "sertif/Shira%20Artanti%20Sudarsono_Database_Design_%E2%80%93_English_Award_Of_Completion_on_the_24th_of_June__2026.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "Networking", title: "CCNA: Introduction to Networks", pdf: "sertif/CCNA-_Introduction_to_Networks_certificate_shira23artanti-gmail-com_96ccd247-3bcc-4611-853a-01543c42eacc.pdf" },
+            { cat: "cisco", issuer: "Cisco & Python", year: "Programming", title: "Python Essentials 1", pdf: "sertif/Python_Essentials_1_certificate_shira03artanti-student-uns-ac-id_d98010fb-7a85-424f-945c-9e4a197cba27.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "OS", title: "Operating Systems Basics", pdf: "sertif/Operating_Systems_Basics_certificate_shira03artanti-student-uns-ac-id_aa68e38b-e8e0-4391-a2e3-4aaf45bd74a5.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "2026", title: "Introduction to IoT", pdf: "sertif/Introduction_to_IoT_certificate_shira03artanti-student-uns-ac-id_0f92af2d-1607-4beb-aa60-bd1884650f95.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "IT", title: "IT Essentials", pdf: "sertif/IT_Essentials_certificate_shira03artanti-student-uns-ac-id_69c3f567-2121-4f6f-9160-4cb589da5ec9.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "Hardware", title: "Computer Hardware Basics", pdf: "sertif/Computer_Hardware_Basics_certificate_shira03artanti-student-uns-ac-id_fbfbef64-4594-4adc-992a-88c37cf537d9.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "IoT", title: "Industrial IoT & Control Systems in Energy", pdf: "sertif/Industrial_IoT_and_Control_Systems_in_Energy_certificate_shira03artanti-student-uns-ac-id_3ec9b14b-b7bc-472c-bbe2-be14199b70e6.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "IoT", title: "Industrial IoT & Control Systems in Manufacturing", pdf: "sertif/Industrial_IoT_and_Control_Systems_in_Manufacturing_certificate_shira03artanti-student-uns-ac-id_1cf5f893-6691-4cf7-90d0-94d43e832b22.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "Digital", title: "Digital Awareness", pdf: "sertif/Digital_Awareness_certificate_shira03artanti-student-uns-ac-id_501f3ac1-3b29-4765-8e69-58e02d7e8fc2.pdf" },
+            { cat: "cisco", issuer: "Cisco", year: "Essentials", title: "Using Computer and Mobile Devices", pdf: "sertif/Using_Computer_and_Mobile_Devices_certificate_shira03artanti-student-uns-ac-id_f5c88afd-d0a9-46e2-a60d-ff5b4daa6b6a.pdf" },
+            { cat: "other", issuer: "Course", year: "2025", title: "Course Attendance Certificate", pdf: "sertif/CourseAttendance20251129-32-sg717o.pdf" }
+        ];
+
+        // RENDER PROYEK (Klik kartu untuk buka Modal Detail)
+        document.getElementById('projectGrid').innerHTML = projects.map((p, i) => `
+            <div onclick="openProjectModal(${i})" class="cursor-pointer group bg-creamDark/40 dark:bg-navy rounded-3xl overflow-hidden border border-navy/10 dark:border-cream/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                <div class="h-44 bg-navy text-cream flex flex-col items-center justify-center relative">
+                    <i class="bi ${p.icon} text-4xl mb-1 group-hover:scale-110 transition"></i>
+                    <span class="font-semibold text-lg">${p.title}</span>
+                </div>
+                <div class="p-6 text-center flex-1 flex flex-col justify-between">
+                    <p class="text-xs text-navySoft/80 dark:text-cream/70 mb-3">${p.desc}</p>
+                    <span class="text-xs font-semibold text-navy dark:text-cream inline-flex items-center justify-center gap-1 opacity-75 group-hover:opacity-100">
+                        Lihat Detail <i class="bi bi-arrow-right"></i>
+                    </span>
+                </div>
+            </div>
+        `).join('');
+
+        // RENDER SERTIFIKAT (Preview PDF langsung di semua kartu)
+        document.getElementById('certGrid').innerHTML = certs.map(c => `
+            <div data-cat="${c.cat}" onclick="openCertModal('${c.title}', '${c.pdf}')" class="cert-card group cursor-pointer bg-white dark:bg-navy rounded-2xl overflow-hidden border border-navy/10 dark:border-cream/15 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-100 dark:bg-navyDeep border-b border-navy/10 dark:border-cream/10">
+                    <iframe src="${c.pdf}#toolbar=0&navpanes=0&scrollbar=0&view=FitH" scrolling="no" class="w-full h-full border-0 pointer-events-none select-none"></iframe>
+                    <div class="absolute inset-0 bg-navyDeep/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <span class="px-4 py-2 rounded-full bg-cream text-navy text-xs font-semibold shadow inline-flex items-center gap-1.5">
+                            <i class="bi bi-zoom-in"></i> Perbesar
+                        </span>
+                    </div>
+                </div>
+                <div class="p-4 flex-1 flex flex-col justify-between">
+                    <div class="flex items-center justify-between gap-2 text-[11px] mb-2">
+                        <span class="px-2.5 py-0.5 rounded-full bg-navy/10 dark:bg-cream/10 text-navy dark:text-cream font-semibold">${c.issuer}</span>
+                        <span class="text-navySoft/70 dark:text-cream/60 font-medium">${c.year}</span>
+                    </div>
+                    <h3 class="font-bold text-sm leading-snug text-navy dark:text-cream">${c.title}</h3>
+                </div>
+            </div>
+        `).join('');
+
+        // DARK MODE & MENU
+        const html = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') html.classList.add('dark');
+        document.getElementById('themeToggle').onclick = () => {
+            html.classList.toggle('dark');
+            localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+        };
+        const mobileMenu = document.getElementById('mobileMenu');
+        document.getElementById('mobileMenuBtn').onclick = () => mobileMenu.classList.toggle('hidden');
+        mobileMenu.querySelectorAll('a').forEach(a => a.onclick = () => mobileMenu.classList.add('hidden'));
+
+        // MODAL PROYEK
+        function openProjectModal(index) {
+            const p = projects[index];
+            document.getElementById('projTitle').innerText = p.title;
+            document.getElementById('projDesc').innerText = p.desc;
+            document.getElementById('projRole').innerHTML = p.role;
+            document.getElementById('projTags').innerHTML = p.tags.map(t =>
+                `<span class="px-3 py-1 rounded-lg bg-navy/5 dark:bg-cream/10 border border-navy/15 dark:border-cream/15 text-xs font-medium">${t}</span>`
+            ).join('');
+            document.getElementById('projDemo').href = p.demo;
+            document.getElementById('projGithub').href = p.github;
+            document.getElementById('modalProject').classList.replace('hidden', 'flex');
+        }
+        function closeProjectModal() {
+            document.getElementById('modalProject').classList.replace('flex', 'hidden');
+        }
+
+        // MODAL SERTIFIKAT & FILTER
+        function openCertModal(title, url) {
+            document.getElementById('certTitle').innerText = title;
+            document.getElementById('certFrame').src = url;
+            document.getElementById('certNewTab').href = url;
+            document.getElementById('modalCert').classList.replace('hidden', 'flex');
+        }
+        function closeCertModal() {
+            document.getElementById('modalCert').classList.replace('flex', 'hidden');
+            document.getElementById('certFrame').src = '';
+        }
+        function filterCerts(cat, btn) {
+            document.querySelectorAll('.cert-filter').forEach(b => {
+                b.classList.remove('bg-navy', 'text-cream', 'dark:bg-cream', 'dark:text-navy');
+                b.classList.add('border', 'border-navy/20', 'dark:border-cream/20');
+            });
+            btn.classList.add('bg-navy', 'text-cream', 'dark:bg-cream', 'dark:text-navy');
+            btn.classList.remove('border', 'border-navy/20', 'dark:border-cream/20');
+            document.querySelectorAll('.cert-card').forEach(card => {
+                card.classList.toggle('hidden', cat !== 'all' && card.dataset.cat !== cat);
+            });
+        }
+
+        // SALIN EMAIL
+        function copyEmail() {
+            navigator.clipboard.writeText('shira23artanti@gmail.com').then(() => {
+                const el = document.getElementById('copyText');
+                const old = el.innerText;
+                el.innerText = 'Email berhasil disalin!';
+                setTimeout(() => el.innerText = old, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
